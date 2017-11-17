@@ -23,6 +23,40 @@ Here are a couple examples:
 
 The following modifiers are available: `⇑`, `shift`, `option`, `⌥`, `alt`, `ctrl`, `control`, `command`, and `⌘`.
 
-In addition to regular letters, numbers, and punctuation, the following special keys can be used for shortcuts: backspace, tab, clear, enter, return, esc, escape, space, up, down, left, right, home, end, pageup, pagedown, del, delete and f1 through f19.
+In addition to regular letters, numbers, and punctuation, the following special keys can be used for shortcuts: `backspace`, `tab`, `clear`, `enter`, `return`, `esc`, `escape`, `space`, `up`, `down`, `left`, `right`, `home`, `end`, `pageup`, `pagedown`, `del`, `delete` and `f1` through `f19`.
 
-Note: key combos are ignored if you're currently focused on a form field. This makes it possible to have shortcuts such as "h" but still be able to type "h" in a form without it triggering the shortcut.
+## Triggering shortcuts while typing in form fields
+
+By default, shortcuts are disabled when you're typing in a form field. This is because if you have a shortcut like `h`, you wouldn't want it to fire whenever you type an `h` in a form field.
+
+However, this is configurable per shortcut. Here are the steps to enable a specific shortcut while you're typing in a form field:
+
+1. Visit [the configuration page](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck).
+2. Expand the shortcut you want to enable in form fields.
+3. Click the "Activation settings" box to expand it.
+4. Check "Active while in form fields".
+5. Click "Save".
+
+## Enabling or disabling shortcuts on specific websites
+
+By default, shortcuts are enabled on every website. However, it's possible to set specific shortcuts to only be enabled on certain websites (i.e., "whitelisted"), or to be disabled on specific websites (i.e., "blacklisted").
+
+Here's how to do that:
+
+1. Visit [the configuration page](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck).
+2. Expand the shortcut you want to enable in form fields.
+3. Click the "Activation settings" box to expand it.
+4. Choose either "All sites except..." or "Only on specific sites"
+5. In the text box, type the sites you want to allow or disallow, one per line. Note that wildcards are supported, so you can type things like `*facebook.com*` or `*mail.google.com*`.
+6. Click "Save".
+
+## Help! Shortkeys isn't working!
+
+So you added some shortcuts and they aren't working? Here are some things to try:
+
+* Reload the tabs you're using to test.
+* Ensure that you're testing on actual websites instead of the new tab page (which Chrome doesn't support).
+* Completely close and reopen your entire browser.
+* If you're a developer, open up the browser console and hit your shortcut key combination to see if you see any JS errors.
+* Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
+* If all else fails, [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).
