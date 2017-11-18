@@ -10,16 +10,16 @@
 
 ## Supported keyboard shortcuts
 
-Key combos are zero or more modifiers (`ctrl`, `shift`, etc.) plus one regular key (letter keys, number keys, arrow keys, etc), all joined with `+` signs (for keys to be hit at the same time) or spaces (for keys to be hit one after another.
+Key combos are zero or more modifiers (`ctrl`, `shift`, etc.) plus one regular key (letter keys, number keys, arrow keys, etc), all joined with `+` signs (for keys to be pressed at the same time) or spaces (for keys to be pressed one after another.
 
 Here are a couple examples:
 
 * `t`
-* `ctrl+l` (hold ctrl and hit l)
-* `t g` (hit t then g)
+* `ctrl+l` (hold ctrl and press l)
+* `t g` (press t then g)
 * `shift+h`
 * `ctrl+shift+⇑+pageup`
-* `alt+f7 r` (hold alt and hit F7, release, then hit r)
+* `alt+f7 r` (hold alt and press F7, release, then press r)
 
 The following modifiers are available: `⇑`, `shift`, `option`, `⌥`, `alt`, `ctrl`, `control`, `command`, and `⌘`.
 
@@ -57,6 +57,6 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Reload the tabs you're using to test.
 * Ensure that you're testing on actual websites instead of the new tab page (which Chrome doesn't support).
 * Completely close and reopen your entire browser.
-* If you're a developer, open up the browser console and hit your shortcut key combination to see if you see any JS errors.
+* If you're a developer, open up the browser console and press your shortcut key combination to see if you see any JS errors.
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
 * If all else fails, [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).
