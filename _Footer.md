@@ -1,0 +1,1 @@
+*If you spot a problem with this wiki, please [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).*
