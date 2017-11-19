@@ -1,6 +1,6 @@
 *While you're here, please [add a review for Shortkeys](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!*
 
-## Initial setup
+### Initial setup
 
 1. Install the [extension from the Webstore](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck?hl=en-US&gl=US).
 2. Visit [the configuration page](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck).
@@ -10,7 +10,7 @@
 
 **Note that shortcuts DO NOT WORK on the new tab page, because Chrome doesn't allow that.
 
-## Supported keyboard shortcuts
+### Supported keyboard shortcuts
 
 Key combos are zero or more modifiers (`ctrl`, `shift`, etc.) plus one regular key (letter keys, number keys, arrow keys, etc), all joined with `+` signs (for keys to be pressed at the same time) or spaces (for keys to be pressed one after another.
 
@@ -27,7 +27,7 @@ The following modifiers are available: `⇑`, `shift`, `option`, `⌥`, `alt`, `
 
 In addition to regular letters, numbers, and punctuation, the following special keys can be used for shortcuts: `backspace`, `tab`, `clear`, `enter`, `return`, `esc`, `escape`, `space`, `up`, `down`, `left`, `right`, `home`, `end`, `pageup`, `pagedown`, `del`, `delete` and `f1` through `f19`.
 
-## Triggering shortcuts while typing in form fields
+### Triggering shortcuts while typing in form fields
 
 By default, shortcuts are disabled when you're typing in a form field. This is because if you have a shortcut like `h`, you wouldn't want it to fire whenever you type an `h` in a form field.
 
@@ -39,7 +39,7 @@ However, this is configurable per shortcut. Here are the steps to enable a speci
 4. Check "Active while in form fields".
 5. Click "Save".
 
-## Enabling or disabling shortcuts on specific websites
+### Enabling or disabling shortcuts on specific websites
 
 By default, shortcuts are enabled on every website. However, it's possible to set specific shortcuts to only be enabled on certain websites (i.e., "whitelisted"), or to be disabled on specific websites (i.e., "blacklisted").
 
