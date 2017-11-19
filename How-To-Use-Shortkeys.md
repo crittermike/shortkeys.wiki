@@ -7,8 +7,7 @@
 3. Add one or more custom shortcuts to that form (see below for more details).
 4. Click "Save".
 5. Reload any open tabs to test out your new shortcuts.
-
-**Note that shortcuts DO NOT WORK on the new tab page, because Chrome doesn't allow that.**
+6. If it didn't work, visit the [[FAQs and Troubleshooting]] page.
 
 ### Supported keyboard shortcuts
 
