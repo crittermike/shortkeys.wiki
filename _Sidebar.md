@@ -1,0 +1,3 @@
+- [Webstore](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck?hl=en-US&gl=US)
+- [Issues and Support](https://github.com/mikecrittenden/chrome-shortkeys/issues)
+- [Code](https://github.com/mikecrittenden/chrome-shortkeys)
