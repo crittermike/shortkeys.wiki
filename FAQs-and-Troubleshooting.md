@@ -1,3 +1,5 @@
+*While you're here, please [add a review for Shortkeys](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!*
+
 ## None of my shortcuts are working! Why isn't Shortkeys doing anything?
 
 So you added some shortcuts and they aren't working? Here are some things to try:
