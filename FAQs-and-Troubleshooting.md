@@ -4,9 +4,9 @@
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
-* Make sure that you aren't testing on a Chrome Webstore page (because Chrome doesn't allow that).
-* Reload the tabs you're using to test.
-* Ensure that you're testing on actual websites instead of the new tab page (which Chrome doesn't support).
+* Make sure that you are not testing on a Chrome Webstore page or the new tab page.
+* Make sure that the page is focused, rather than the address bar.
+* Reload any tabs that you're using to test.
 * Completely close and reopen your entire browser.
 * If you're a developer, open up the browser console and press your shortcut key combination to see if you see any JS errors.
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
