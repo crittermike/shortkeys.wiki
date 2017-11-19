@@ -1,4 +1,4 @@
-## Getting started
+# Setup instructions
 
 1. Install the [extension from the Webstore](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck?hl=en-US&gl=US).
 2. Visit [the configuration page](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck).
@@ -50,10 +50,13 @@ Here's how to do that:
 5. In the text box, type the sites you want to allow or disallow, one per line. Note that wildcards are supported, so you can type things like `*facebook.com*` or `*mail.google.com*`.
 6. Click "Save".
 
-## Help! Shortkeys isn't working!
+# Frequently Asked Quesitons
+
+## None of my shortcuts are working! Why isn't Shortkeys doing anything?
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
+* Make sure that you aren't testing on a Chrome Webstore page (because Chrome doesn't allow that).
 * Reload the tabs you're using to test.
 * Ensure that you're testing on actual websites instead of the new tab page (which Chrome doesn't support).
 * Completely close and reopen your entire browser.
@@ -61,7 +64,12 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
 * If all else fails, [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).
 
-## Chrome's keyboard shortcuts settings vs. Shortkeys settings
+## Do I use Chrome's keyboard shortcuts settings or Shortkeys settings?
+
+Shortkeys offers 2 methods of adding shortcuts:
+
+1. The Shortkeys options popup
+2. Chrome's built in "Keyboard Shortcuts" popup
 
 Some types of actions are supported in both Shortkey's custom settings popup AND Chrome's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
 
