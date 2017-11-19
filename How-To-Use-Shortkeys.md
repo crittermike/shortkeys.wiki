@@ -8,7 +8,7 @@
 4. Click "Save".
 5. Reload any open tabs to test out your new shortcuts.
 
-**Note that shortcuts DO NOT WORK on the new tab page, because Chrome doesn't allow that.
+**Note that shortcuts DO NOT WORK on the new tab page, because Chrome doesn't allow that.**
 
 ### Supported keyboard shortcuts
 
