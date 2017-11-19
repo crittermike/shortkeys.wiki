@@ -1,6 +1,6 @@
 *While you're here, please [add a review for Shortkeys](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!*
 
-## None of my shortcuts are working! Why isn't Shortkeys doing anything?
+### None of my shortcuts are working! Why isn't Shortkeys doing anything?
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
@@ -12,7 +12,7 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
 * If all else fails, [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).
 
-## Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?
+### Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?
 
 Shortkeys offers 2 methods of adding shortcuts:
 
