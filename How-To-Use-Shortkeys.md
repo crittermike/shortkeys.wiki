@@ -51,3 +51,7 @@ Here's how to do that:
 4. Choose either "All sites except..." or "Only on specific sites"
 5. In the text box, type the sites you want to allow or disallow, one per line. Note that wildcards are supported, so you can type things like `*facebook.com*` or `*mail.google.com*`.
 6. Click "Save".
+
+### Help! Something isn't working!
+
+Visit the [[FAQs and Troubleshooting]] page.
