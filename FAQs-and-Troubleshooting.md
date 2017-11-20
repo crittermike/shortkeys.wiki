@@ -25,4 +25,17 @@ The main cons are that you're more restricted in which shortcuts you can enter (
 
 Some types of actions are supported in both Shortkey's custom settings popup AND Chrome's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
 
-To try it out, visit chrome://extensions and scroll to the bottom, then click "Keyboard Shortcuts."
+To try it out, visit [chrome://extensions](chrome://extensions) and scroll to the bottom, then click "Keyboard Shortcuts."
+
+### Can I use Shortkeys to disable a core Chrome shortcut?
+
+Shortkeys does its best to make this possible, but in some cases Chrome just doesn't allow it. It depends on the shortcut. Here are the steps to try:
+
+1. Go to [chrome://extensions](chrome://extensions) and click "Keyboard Shortcuts" at the bottom
+2. Find the one that says `Do nothing (disable Chrome shortcut)` and type the shortcut you want to disable next to that
+3. Click save and see if that worked. If it worked, then great, you're done!
+4. If that didn't work, go to the [Shortkeys settings](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck) and add a new Shortcut
+5. Type the shortcut you want to disable into the Keyboard Shortcut field
+6. Change the behavior to "Do nothing" (at the bottom of the list).
+7. Save that, then reload a browser tab somewhere and test it.
+8. If it STILL didn't work, then most likely the one you want to disable is one of the ones that Chrome doesn't allow disabling.
