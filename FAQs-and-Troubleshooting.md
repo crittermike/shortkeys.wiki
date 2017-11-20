@@ -39,3 +39,9 @@ Shortkeys does its best to make this possible, but in some cases Chrome just doe
 6. Change the behavior to "Do nothing" (at the bottom of the list).
 7. Save that, then reload a browser tab somewhere and test it.
 8. If it STILL didn't work, then most likely the one you want to disable is one of the ones that Chrome doesn't allow disabling.
+
+### Why aren't my settings being synced to my other Chrome installations?
+
+Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [refuses to sync anything over 8KB](https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM). If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
+
+In that case, Shortkeys will still save your settings locally, and everything will still work, but your settings won't automatically sync to any other Chrome installations you have signed into your account, such as if you have multiple computers. You'll have to manually move them yourself in that case.
