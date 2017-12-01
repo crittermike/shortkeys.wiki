@@ -2,4 +2,4 @@
 https://github.com/mikecrittenden/chrome-shortkeys/labels/enhancement
 
 
-return to 
+return to [[Home]]
