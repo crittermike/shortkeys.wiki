@@ -1,2 +1,2 @@
 ===Links===
-*https://stackoverflow.com/questions/5637530/disable-shortcuts-in-google-chrome
+*[https://stackoverflow.com/questions/5637530/disable-shortcuts-in-google-chrome https://stackoverflow.com/questions/5637530/disable-shortcuts-in-google-chrome]
