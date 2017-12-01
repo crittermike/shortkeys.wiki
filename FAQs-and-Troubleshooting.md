@@ -38,7 +38,7 @@ Shortkeys does its best to make this possible, but in some cases Chrome just doe
 5. Type the shortcut you want to disable into the Keyboard Shortcut field
 6. Change the behavior to "Do nothing" (at the bottom of the list).
 7. Save that, then reload a browser tab somewhere and test it.
-8. If it STILL didn't work, then most likely the one you want to disable is one of the ones that Chrome doesn't allow disabling.
+8. If it STILL didn't work, then most likely the one you want to disable is one of the ones that [[Chrome doesn't allow disabling|Shortcut keys Chrome doesn't allow disabling]].
 
 ### Why aren't my settings being synced to my other Chrome installations?
 
