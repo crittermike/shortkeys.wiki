@@ -45,3 +45,19 @@ Shortkeys does its best to make this possible, but in some cases Chrome just doe
 Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [refuses to sync anything over 8KB](https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM). If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
 
 In that case, Shortkeys will still save your settings locally, and everything will still work, but your settings won't automatically sync to any other Chrome installations you have signed into your account, such as if you have multiple computers. You'll have to manually move them yourself in that case.
+
+### Why are all these permissions required?
+
+Here's the full list of permissions required along with the reasoning for each of them:
+
+**Read and change all your data on the websites you visit**
+
+This is the only way to inject Javascript into the pages you visit, which is necessary to listen for shortcut key combos. Also, a lot of the commands (such as scrolling) require running Javascript on the page.
+
+**Read and change your bookmarks**
+
+This is required to get a list of your bookmarks in order to bind keyboard shortcuts to opening bookmarks.
+
+**Modify data you copy and paste**
+
+This is required for the "Copy URL to clipboard" command.
