@@ -70,3 +70,5 @@ The following permissions are requested by the extension, but users aren't warne
 - **Sessions**: This allows us to fetch the most recently closed tabs and restore them, for the "Restore closed tab" command.
 - **Browsing Data**: This is necessary for the "Clear downloads** shortcut, since downloads are considered browsing data.
 - **Storage**: This one just allows us to save your Shortkeys settings and fetch them later.
+
+If you're still nervous about anything here, feel free to look through the source code for yourself. If you feel that something really is unnecessary, then please file an issue.
