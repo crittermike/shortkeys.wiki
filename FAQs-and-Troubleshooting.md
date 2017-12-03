@@ -61,3 +61,12 @@ This is required to get a list of your bookmarks in order to bind keyboard short
 **Modify data you copy and paste**
 
 This is required for the "Copy URL to clipboard" command.
+
+**Other permissions**
+
+The following permissions are requested by the extension, but users aren't warned about them upon installation. Still, for the sake of completeness, here they are:
+
+- **Tabs**: This lets us do tab operations such as closing tabs, moving tabs, duplicating tabs, etc.
+- **Sessions**: This allows us to fetch the most recently closed tabs and restore them, for the "Restore closed tab" command.
+- **Browsing Data**: This is necessary for the "Clear downloads** shortcut, since downloads are considered browsing data.
+- **Storage**: This one just allows us to save your Shortkeys settings and fetch them later.
