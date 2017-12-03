@@ -48,7 +48,7 @@ In that case, Shortkeys will still save your settings locally, and everything wi
 
 ### Why are all these permissions required?
 
-Here's the full list of permissions required along with the reasoning for each of them:
+Here's the list of permissions required along with the reasoning for each of them:
 
 **Read and change all your data on the websites you visit**
 
