@@ -4,7 +4,7 @@
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
-* Make sure that you are not testing on a Chrome Webstore page or the new tab page.
+* Make sure that you are not testing on a Chrome Webstore page or the new tab page ([shortcuts don't work there unless added from Chrome's keyboard shortcut settings](https://github.com/mikecrittenden/chrome-shortkeys/wiki/FAQs-and-Troubleshooting#do-i-use-chromes-keyboard-shortcuts-settings-or-the-shortkeys-options-page))
 * Make sure that the page is focused, rather than the address bar.
 * Reload any tabs that you're using to test.
 * Completely close and reopen your entire browser.
