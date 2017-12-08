@@ -54,3 +54,7 @@ Here's how to do that:
 ### Help! Something isn't working!
 
 Visit the [[FAQs and Troubleshooting]] page.
+
+### Full list of commands
+
+(Work in progress)
