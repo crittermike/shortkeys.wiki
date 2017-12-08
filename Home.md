@@ -6,4 +6,6 @@ If you're looking on instructions for using Shortkeys, visit the **[[How To Use 
 
 If something's not working, try the **[[FAQs and Troubleshooting]]** page.
 
-Here is the [[Roadmap]] for the project
+To learn how to write code for Shortkeys, visit the [[Development setup instructions]] page.
+
+Finally, here is the [[Roadmap]] for the project.
