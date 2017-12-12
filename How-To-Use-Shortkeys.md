@@ -56,25 +56,24 @@ Here's how to do that:
 Visit the [[FAQs and Troubleshooting]] page.
 
 ### Full list of commands
-
 | Action  | Category | Description | Built in* |
 | --- | --- | ---| --- |
 | Jump to tab or URL | Tabs | If a tab exists that matches a URL pattern, focus it, otherwise create one. |  |
-| New tab | Tabs | Open a new blank tab |  |
-| Close tab | Tabs | Close the currently focused tab |  |
-| Close other tabs | Tabs | Close every tab except for the currently focused tab |  |
-| Close tabs to the left | Tabs | Close every tab that is to the left of the current tab |  |
-| Close tabs to the right | Tabs | Close every tab that is to the right of the current tab |  |
-| Duplicate tab | Tabs | Clone the currently viewed tab |  |
-| Reopen last closed tab | Tabs | Reopen the tab that you most recently closed |  |
-| Next tab | Tabs | Switch to the next tab (to the right) |  |
-| Previous tab | Tabs | Switch to the previous tab (to the left) |  |
-| First tab | Tabs | Switch to the first tab |  |
-| Last tab | Tabs | Switch to the last tab |  |
-| Pin/unpin tab | Tabs | Toggle pinning on the current tab |  |
-| Mute/unmute tab | Tabs | Toggle muting on the current tab |  |
-| Move tab left | Tabs | Swap the current tab with the one to the left of it |  |
-| Move tab right | Tabs | Swap the current tab with the one to the right of it |  |
+| New tab | Tabs | Open a new blank tab | ✔️ |
+| Close tab | Tabs | Close the currently focused tab | ✔️ |
+| Close other tabs | Tabs | Close every tab except for the currently focused tab | ✔️ |
+| Close tabs to the left | Tabs | Close every tab that is to the left of the current tab | ✔️ |
+| Close tabs to the right | Tabs | Close every tab that is to the right of the current tab | ✔️ |
+| Duplicate tab | Tabs | Clone the currently viewed tab | ✔️ |
+| Reopen last closed tab | Tabs | Reopen the tab that you most recently closed | ✔️ |
+| Next tab | Tabs | Switch to the next tab (to the right) | ✔️ |
+| Previous tab | Tabs | Switch to the previous tab (to the left) | ✔️ |
+| First tab | Tabs | Switch to the first tab | ✔️ |
+| Last tab | Tabs | Switch to the last tab | ✔️ |
+| Pin/unpin tab | Tabs | Toggle pinning on the current tab | ✔️ |
+| Mute/unmute tab | Tabs | Toggle muting on the current tab | ✔️ |
+| Move tab left | Tabs | Swap the current tab with the one to the left of it | ✔️ |
+| Move tab right | Tabs | Swap the current tab with the one to the right of it | ✔️ |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
@@ -85,3 +84,4 @@ Visit the [[FAQs and Troubleshooting]] page.
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
+
