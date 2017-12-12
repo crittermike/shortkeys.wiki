@@ -105,3 +105,4 @@ Visit the [[FAQs and Troubleshooting]] page.
 | Trigger another shortcut | Other | This allows you to have multiple shortcuts to trigger the same action |  |
 | Click button and switch to next tab | Other | This is typically only useful for people who play Tribal Wars |  |
 
+\* Supported by Shortkeys in Chrome's built in Keyboard Shortcuts UI. [More info](https://github.com/mikecrittenden/chrome-shortkeys/wiki/FAQs-and-Troubleshooting#do-i-use-chromes-keyboard-shortcuts-settings-or-the-shortkeys-options-page).
