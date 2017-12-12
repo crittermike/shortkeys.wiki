@@ -1,0 +1,4 @@
+The add on for Mozilla can be found here:
+*https://addons.mozilla.org/en-US/firefox/addon/shortkeys/
+
+return to [[Home]]
