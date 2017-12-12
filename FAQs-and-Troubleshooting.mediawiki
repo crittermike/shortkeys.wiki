@@ -72,3 +72,6 @@ The following permissions are requested by the extension, but users aren't warne
 - **Storage**: This one just allows us to save your Shortkeys settings and fetch them later.
 
 If you're still nervous about anything here, feel free to look through the source code for yourself. If you feel that something really is unnecessary, then please file an issue.
+
+====Notes====
+The link to the [[Firefox]] version can be found [[Firefox|here]]
