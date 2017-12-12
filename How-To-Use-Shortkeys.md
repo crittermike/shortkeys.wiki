@@ -74,14 +74,34 @@ Visit the [[FAQs and Troubleshooting]] page.
 | Mute/unmute tab | Tabs | Toggle muting on the current tab | ✔️ |
 | Move tab left | Tabs | Swap the current tab with the one to the left of it | ✔️ |
 | Move tab right | Tabs | Swap the current tab with the one to the right of it | ✔️ |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Scroll to top | Scrolling | Jump to the very top of the page | ✔ |
+| Scroll to bottom | Scrolling | Jump to the very bottom of the page | ✔ |
+| Scroll up | Scrolling | Scroll up by 50px | ✔ |
+| Scroll up more | Scrolling | Scroll up by 500px | ✔ |
+| Scroll down | Scrolling | Scroll down by 50px | ✔ |
+| Scroll down more | Scrolling | Scroll down by 500px | ✔ |
+| Scroll left | Scrolling | Scroll left by 50px | ✔ |
+| Scroll left more | Scrolling | Scroll left by 500px | ✔ |
+| Scroll right | Scrolling | Scroll right by 50px | ✔ |
+| Scroll right more | Scrolling | Scroll right by 500px | ✔ |
+| Go back | Location | The same thing as clicking the "Back" button | ✔ |
+| Go forward | Location | The same thing as clicking the "Forward" button | ✔ |
+| Reload | Location | Reload the current tab | ✔ |
+| Copy URL | Location | Copy the URL of the current tab to the clipboard | ✔ |
+| Search Google for selected text | Location | Opens a new tab with a Google search for whatever text is selected | ✔ |
+| Open bookmark | Bookmarks | Open a pre-selected bookmark in the current tab |  |
+| Open bookmark in new tab | Bookmarks | Open a pre-selected bookmark in a new focused tab |  |
+| Open bookmark in background tab | Bookmarks | Open a pre-selected bookmark in a new background tab |  |
+| New window | Windows | Open a new empty window | ✔ |
+| New private window | Windows | Open a new incognito/private window | ✔ |
+| Close window | Windows | Close the current window, including all tabs | ✔ |
+| Zoom in | Zooming | Zoom in on the current page | ✔ |
+| Zoom out | Zooming | Zoom out on the current page | ✔ |
+| Reset zoom | Zooming | Reset the zoom to 100% (default) | ✔ |
+| Run Javascript | Other | Run custom JS within the context of the currently viewed page |  |
+| Clear downloads | Other | Clear the recent downloads page and close the downloads bar | ✔ |
+| View source | Other | Open a new tab with the source HTML of the current tab | ✔ |
+| Do nothing | Other | This is for disabling core browser shortcuts, but note that some shortcuts can't be disabled | ✔ |
+| Trigger another shortcut | Other | This allows you to have multiple shortcuts to trigger the same action |  |
+| Click button and switch to next tab | Other | This is typically only useful for people who play Tribal Wars |  |
 
