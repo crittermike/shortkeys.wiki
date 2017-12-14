@@ -11,7 +11,9 @@
 
 ### Supported keyboard shortcuts
 
-Key combos are zero or more modifiers (`ctrl`, `shift`, etc.) plus one regular key (letter keys, number keys, arrow keys, etc), all joined with `+` signs (for keys to be pressed at the same time) or spaces (for keys to be pressed one after another.
+Key combos are zero or more modifiers (`ctrl`, `shift`, etc.) plus one regular key (letter keys, number keys, arrow keys, etc), all joined with `+` signs (for keys to be pressed at the same time) or spaces (for keys to be pressed one after another. 
+
+**Note that you have to use `+` rather than `-` to signify pressing keys at the same time. Example: `ctrl+b` will work but `ctrl-b` will not.**
 
 Here are a couple examples:
 
