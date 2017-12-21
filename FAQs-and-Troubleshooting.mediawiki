@@ -4,13 +4,13 @@
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
-* Make sure that you are not testing on a Chrome Webstore page or the new tab page (shortcuts don't work there unless added from [Chrome's keyboard shortcut settings](https://github.com/mikecrittenden/chrome-shortkeys/wiki/FAQs-and-Troubleshooting#do-i-use-chromes-keyboard-shortcuts-settings-or-the-shortkeys-options-page))
+* Make sure that you are not testing on a Chrome Webstore page or the new tab page (shortcuts don't work there unless added from [https://github.com/mikecrittenden/chrome-shortkeys/wiki/FAQs-and-Troubleshooting#do-i-use-chromes-keyboard-shortcuts-settings-or-the-shortkeys-options-page Chrome's keyboard shortcut settings])
 * Make sure that the page is focused, rather than the address bar.
 * Reload any tabs that you're using to test.
 * Completely close and reopen your entire browser.
 * If you're a developer, open up the browser console and press your shortcut key combination to see if you see any JS errors.
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
-* If all else fails, [https://github.com/mikecrittenden/chrome-shortkeys/issues) file an issue].
+* If all else fails, [https://github.com/mikecrittenden/chrome-shortkeys/issues file an issue].
 
 ### Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?
 
@@ -42,7 +42,7 @@ Shortkeys does its best to make this possible, but in some cases Chrome just doe
 
 ### Why aren't my settings being synced to my other Chrome installations?
 
-Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [refuses to sync anything over 8KB](https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM). If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
+Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM refuses to sync anything over 8KB]. If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
 
 In that case, Shortkeys will still save your settings locally, and everything will still work, but your settings won't automatically sync to any other Chrome installations you have signed into your account, such as if you have multiple computers. You'll have to manually move them yourself in that case.
 
