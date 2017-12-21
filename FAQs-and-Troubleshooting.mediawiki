@@ -1,6 +1,6 @@
 *While you're here, please [https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!* add a review for Shortkeys]
 
-### None of my shortcuts are working! Why isn't Shortkeys doing anything?
+===None of my shortcuts are working! Why isn't Shortkeys doing anything?===
 
 So you added some shortcuts and they aren't working? Here are some things to try:
 
@@ -12,7 +12,7 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
 * If all else fails, [https://github.com/mikecrittenden/chrome-shortkeys/issues file an issue].
 
-### Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?
+===Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?===
 
 Shortkeys offers 2 methods of adding shortcuts:
 
@@ -27,7 +27,7 @@ Some types of actions are supported in both Shortkey's custom settings popup AND
 
 To try it out, visit [chrome://extensions](chrome://extensions) and scroll to the bottom, then click "Keyboard Shortcuts."
 
-### Can I use Shortkeys to disable a core Chrome shortcut?
+===Can I use Shortkeys to disable a core Chrome shortcut?===
 
 Shortkeys does its best to make this possible, but in some cases Chrome just doesn't allow it. It depends on the shortcut. Here are the steps to try:
 
@@ -40,13 +40,13 @@ Shortkeys does its best to make this possible, but in some cases Chrome just doe
 7. Save that, then reload a browser tab somewhere and test it.
 8. If it STILL didn't work, then most likely the one you want to disable is one of the ones that [[Chrome doesn't allow disabling|Shortcut keys Chrome doesn't allow disabling]].
 
-### Why aren't my settings being synced to my other Chrome installations?
+===Why aren't my settings being synced to my other Chrome installations?===
 
 Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM refuses to sync anything over 8KB]. If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
 
 In that case, Shortkeys will still save your settings locally, and everything will still work, but your settings won't automatically sync to any other Chrome installations you have signed into your account, such as if you have multiple computers. You'll have to manually move them yourself in that case.
 
-### Why are all these permissions required?
+===Why are all these permissions required?===
 
 Here's the list of permissions required along with the reasoning for each of them:
 
