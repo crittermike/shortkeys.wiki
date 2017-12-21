@@ -31,10 +31,10 @@ To try it out, visit [chrome://extensions](chrome://extensions) and scroll to th
 
 Shortkeys does its best to make this possible, but in some cases Chrome just doesn't allow it. It depends on the shortcut. Here are the steps to try:
 
-1. Go to [chrome://extensions](chrome://extensions) and click "Keyboard Shortcuts" at the bottom
+1. Go to [chrome://extensions chrome://extensions] and click "Keyboard Shortcuts" at the bottom
 2. Find the one that says `Do nothing (disable Chrome shortcut)` and type the shortcut you want to disable next to that
 3. Click save and see if that worked. If it worked, then great, you're done!
-4. If that didn't work, go to the [Shortkeys settings](chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck) and add a new Shortcut
+4. If that didn't work, go to the [chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck Shortkeys settings] and add a new Shortcut
 5. Type the shortcut you want to disable into the Keyboard Shortcut field
 6. Change the behavior to "Do nothing" (at the bottom of the list).
 7. Save that, then reload a browser tab somewhere and test it.
