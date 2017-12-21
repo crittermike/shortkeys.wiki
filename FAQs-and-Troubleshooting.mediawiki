@@ -1,5 +1,3 @@
-*While you're here, please [add a review for Shortkeys](https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!*
-
 *While you're here, please [https://chrome.google.com/webstore/detail/shortkeys-custom-keyboard/logpjaacgmcbpdkdchjiaagddngobkck/reviews?hl=en-US&gl=US)!* add a review for Shortkeys]
 
 ### None of my shortcuts are working! Why isn't Shortkeys doing anything?
@@ -12,7 +10,7 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Completely close and reopen your entire browser.
 * If you're a developer, open up the browser console and press your shortcut key combination to see if you see any JS errors.
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
-* If all else fails, [file an issue](https://github.com/mikecrittenden/chrome-shortkeys/issues).
+* If all else fails, [https://github.com/mikecrittenden/chrome-shortkeys/issues) file an issue].
 
 ### Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?
 
