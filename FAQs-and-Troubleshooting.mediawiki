@@ -25,7 +25,10 @@ The main cons are that you're more restricted in which shortcuts you can enter (
 
 Some types of actions are supported in both Shortkey's custom settings popup AND Chrome's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
 
-To try it out, visit [chrome://extensions](chrome://extensions) and scroll to the bottom, then click "Keyboard Shortcuts."
+To try it out, visit [chrome://extensions chrome://extensions] and scroll to the bottom, then click "Keyboard Shortcuts."
+
+*Chrome Shortcuts: https://support.google.com/chromebook/answer/183101?hl=en
+*Chrome Developer Tools shortcuts: https://developers.google.com/web/tools/chrome-devtools/shortcuts
 
 ===Can I use Shortkeys to disable a core Chrome shortcut?===
 
@@ -50,26 +53,26 @@ In that case, Shortkeys will still save your settings locally, and everything wi
 
 Here's the list of permissions required along with the reasoning for each of them:
 
-**Read and change all your data on the websites you visit**
+====Read and change all your data on the websites you visit====
 
 This is the only way to inject Javascript into the pages you visit, which is necessary to listen for shortcut key combos. Also, a lot of the commands (such as scrolling) require running Javascript on the page.
 
-**Read and change your bookmarks**
+====Read and change your bookmarks====
 
 This is required to get a list of your bookmarks in order to bind keyboard shortcuts to opening bookmarks.
 
-**Modify data you copy and paste**
+====Modify data you copy and paste====
 
 This is required for the "Copy URL to clipboard" command.
 
-**Other permissions**
+====Other permissions====
 
 The following permissions are requested by the extension, but users aren't warned about them upon installation. Still, for the sake of completeness, here they are:
 
-- **Tabs**: This lets us do tab operations such as closing tabs, moving tabs, duplicating tabs, etc.
-- **Sessions**: This allows us to fetch the most recently closed tabs and restore them, for the "Restore closed tab" command.
-- **Browsing Data**: This is necessary for the "Clear downloads** shortcut, since downloads are considered browsing data.
-- **Storage**: This one just allows us to save your Shortkeys settings and fetch them later.
+* **Tabs**: This lets us do tab operations such as closing tabs, moving tabs, duplicating tabs, etc.
+* **Sessions**: This allows us to fetch the most recently closed tabs and restore them, for the "Restore closed tab" command.
+* **Browsing Data**: This is necessary for the "Clear downloads** shortcut, since downloads are considered browsing data.
+* **Storage**: This one just allows us to save your Shortkeys settings and fetch them later.
 
 If you're still nervous about anything here, feel free to look through the source code for yourself. If you feel that something really is unnecessary, then please file an issue.
 
