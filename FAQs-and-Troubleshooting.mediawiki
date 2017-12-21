@@ -78,3 +78,5 @@ If you're still nervous about anything here, feel free to look through the sourc
 
 ====Notes====
 The link to the [[Firefox]] version can be found [[Firefox|here]]
+
+return to: [[Home]]
