@@ -2,7 +2,7 @@ Don't be scared! Setup only takes 2 minutes.
 
 ```
 npm install
-gulp build --watch`
+gulp build --watch
 ```
 
 Then go to `[chrome://extensions](chrome://extensions)` and check "Developer mode", and click "Load unpacked extension" and open the `dist/` directory.
