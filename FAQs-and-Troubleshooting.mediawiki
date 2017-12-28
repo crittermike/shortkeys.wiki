@@ -16,8 +16,8 @@ So you added some shortcuts and they aren't working? Here are some things to try
 
 Shortkeys offers 2 methods of adding shortcuts:
 
-1. The '''Shortkeys options popup''', which allows more flexibility and options and power but doesn't allow shortcuts to run when the address bar is focused or when you're on the new tab page (due to Chrome's restrictions on extensions)
-2. Chrome's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to Chrome's restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
+# The '''Shortkeys options popup''', which allows more flexibility and options and power but doesn't allow shortcuts to run when the address bar is focused or when you're on the new tab page (due to Chrome's restrictions on extensions)
+# Chrome's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to Chrome's restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
 
 The main benefit of using Chrome's keyboard shortcut settings is that it will work on special pages (such as on the new tab page) and when the address bar is focused, whereas shortcuts entered from the Shortkeys settings don't have access to that.
 
