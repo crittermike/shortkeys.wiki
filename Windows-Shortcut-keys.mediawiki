@@ -1,0 +1,183 @@
+Here is a list of Shortkeys for Windows:
+
+You can find a sortable version of this table here: [https://sterbalssundrystudies.miraheze.org/wiki/Chrome_Windows_Shortcut_Keys https://sterbalssundrystudies.miraheze.org/wiki/Chrome_Windows_Shortcut_Keys]
+
+{|class = "wikitable sortable"
+|-
+!Group
+!Action
+!Shortkey
+|-
+|Tab and window ||New Window||Ctrl + n
+|-
+|Tab and window ||Incognito mode||Ctrl + Shift + n
+|-
+|Tab and window ||New Tab||Ctrl + t
+|-
+|Tab and window ||Reload Tab||Ctrl + Shift + t
+|-
+|Tab and window ||Next Tab||Ctrl + Tab or Ctrl + PgDn
+|-
+|Tab and window ||previous tab||Ctrl + Shift + Tab or Ctrl + PgUp
+|-
+|Tab and window ||1st Tab||CTRL + 1
+|-
+|Tab and window ||Tab #||Ctrl + 1 through Ctrl + 8
+|-
+|Tab and window ||Last Tab||Ctrl + 9
+|-
+|Tab and window ||Home Page||Alt + Home
+|-
+|Tab and window ||Back||Alt + Left arrow
+|-
+|Tab and window ||Forward||Alt + Right arrow
+|-
+|Tab and window ||Close Tab||Ctrl + w or Ctrl + F4
+|-
+|Tab and window ||Close all||Ctrl + Shift + w
+|-
+|Tab and window ||Minimize window||Alt + Space + n
+|-
+|Tab and window ||Maximize window||Alt + Space + x
+|-
+|Tab and window ||Close Chrome||Alt + F4
+|-
+|Tab and window ||Quit window||Ctrl + Shift + q
+|-
+|Chrome||the menu||Alt + f or Alt + e or F10
+|-
+|Chrome||Bookmarks bar||Ctrl + Shift + b
+|-
+|Chrome||Bookmarks Manager||Ctrl + Shift + o
+|-
+|Chrome||History||Ctrl + h
+|-
+|Chrome||Downloads||Ctrl + j
+|-
+|Chrome||Manager||Shift + Esc
+|-
+|Chrome||Select 1st Button Chrome toolbar||Shift + Alt + t
+|-
+|Chrome||Rotate between Address bar, Bookmarks bar and page||F6
+|-
+|Chrome||Reveres Rotate between Address bar, Bookmarks bar and page||Shift + F6
+|-
+|Chrome||Find||Ctrl + f or F3
+|-
+|Chrome||Find Next Match||Ctrl + g
+|-
+|Chrome||Find Previous Match||Ctrl + Shift + g
+|-
+|Chrome||Developer Tools||Ctrl + Shift + j or F12
+|-
+|Chrome||Clear Browsing Data||Ctrl + Shift + Delete
+|-
+|Chrome||Help Center||F1
+|-
+|Chrome||Select User||Ctrl + Shift + m
+|-
+|Chrome||Feedback Form||Alt + Shift + i
+|-
+|Address bar ||Search||Type a search term + Enter
+|-
+|Address bar ||Search with other engine||Type a search engine name + Tab
+|-
+|Address bar ||open name with www and .com||Type a site name + Ctrl + Enter
+|-
+|Address bar ||Search in new tab||Type a search term + Alt + Enter
+|-
+|Address bar ||Address bar||Ctrl + l or Alt + d or F6
+|-
+|Address bar ||Search||Ctrl + k or Ctrl + e
+|-
+|Address bar ||Remove Predictions||Down arrow to highlight + Shift + Delete
+|-
+|Webpage ||Print||Ctrl + p
+|-
+|Webpage ||Save||Ctrl + s
+|-
+|Webpage ||Reload Tab||F5 or Ctrl + r
+|-
+|Webpage ||Reload Page no cache||Shift + F5 or Ctrl + Shift + r
+|-
+|Webpage ||Stop||Esc
+|-
+|Webpage ||Go forward through clickable items||Tab
+|-
+|Webpage ||Go backward through clickable items||Shift + Tab
+|-
+|Webpage ||Open file||Ctrl + o + Select a file
+|-
+|Webpage ||Show source||Ctrl + u
+|-
+|Webpage ||Bookmark||Ctrl + d
+|-
+|Webpage ||Save Open Tabs as bookmarks||Ctrl + Shift + d
+|-
+|Webpage ||Fullscreen toggle||F11
+|-
+|Webpage ||Zoom In||Ctrl and +
+|-
+|Webpage ||Zoom Out||Ctrl and -
+|-
+|Webpage ||100%||Ctrl + 0
+|-
+|Webpage ||Move one screen down||Space or PgDn
+|-
+|Webpage ||Move one screen up||Shift + Space or PgUp
+|-
+|Webpage ||Top of page||Home
+|-
+|Webpage ||Bottom of page||End
+|-
+|Webpage ||Scroll horizontally||Shift + Scroll your mousewheel
+|-
+|Webpage ||Cursor left one word||Ctrl + Left arrow
+|-
+|Webpage ||Cursor right one word||Ctrl + Right arrow
+|-
+|Webpage ||Delete previous word||Ctrl + Backspace
+|-
+|Webpage ||Notification focus||Alt + n
+|-
+|Webpage ||Allow within a notification||Alt + Shift + a
+|-
+|Webpage ||Deny within a notification||Alt + Shift + d
+|-
+|Webpage ||Hoime Page||Alt + Home
+|-
+|Mouse ||Open Link||Drag a link to a tab
+|-
+|Mouse ||Open Link in background||Ctrl + Click a link
+|-
+|Mouse ||Follow Link to new tab||Ctrl + Shift + Click a link
+|-
+|Mouse ||Open Link to new tab without keyboard||Drag a link to a blank area of the tab strip
+|-
+|Mouse ||Open link in new window||Shift + Click a link
+|-
+|Mouse ||Open tab in new window without keyboard||Drag the tab out of the tab strip
+|-
+|Mouse ||Move tab without keyboard||Drag the tab into an existing window
+|-
+|Mouse ||Return Tab without keyboard||Press Esc while dragging
+|-
+|Mouse ||Bookmark without keyboard||Drag the web address to the Bookmarks Bar
+|-
+|Mouse ||Save Link with click||Alt + Click a link
+|-
+|Mouse ||Browsing History||Right-click Back <-  or Next ->  , or click & hold <- Back  or Next ->
+|-
+|Mouse ||Min/Maximize Window||Double-click a blank area of the tab strip
+|-
+|Mouse ||Increase Zoom||Ctrl + Scroll your mousewheel up
+|-
+|Mouse ||Lower Zoom||Ctrl + Scroll your mousewheel down
+|-
+|}
+
+===Sources===
+*https://support.google.com/chrome/answer/157179?hl=en
+*https://fossbytes.com/30-windows-browser-keyboard-shortcuts-for-chrome-firefox-edge/
+
+return [[Home]]
