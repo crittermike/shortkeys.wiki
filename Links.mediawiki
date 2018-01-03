@@ -1,5 +1,5 @@
 Helpful links regarding keyboard shortcuts:
 
-*Configuring Keyboard Shortcuts for extensions: chrome://extensions/configureCommands
+*Configuring Keyboard Shortcuts for extensions: [chrome://extensions/configureCommands chrome://extensions/configureCommands]
 
 return [[Home]]
