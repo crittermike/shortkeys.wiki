@@ -79,4 +79,6 @@ If you're still nervous about anything here, feel free to look through the sourc
 ====Notes====
 The link to the [[Firefox]] version can be found [[Firefox|here]]
 
+A good sample format for a bug report can be found here: https://github.com/mikecrittenden/shortkeys/issues/129
+
 return to: [[Home]]
