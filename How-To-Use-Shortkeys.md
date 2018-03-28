@@ -108,3 +108,5 @@ Visit the [[FAQs and Troubleshooting]] page.
 | Click button and switch to next tab | Other | This is typically only useful for people who play Tribal Wars |  |
 
 \* Supported by Shortkeys in Chrome's built in Keyboard Shortcuts UI. You can access the built in list by entering this URL: chrome://extensions/configureCommands on the address bar. [More info](https://github.com/mikecrittenden/chrome-shortkeys/wiki/FAQs-and-Troubleshooting#do-i-use-chromes-keyboard-shortcuts-settings-or-the-shortkeys-options-page).
+
+return to: [[Home]]
