@@ -17,35 +17,32 @@ So you added some shortcuts and they aren't working? Here are some things to try
 Shortkeys offers 2 methods of adding shortcuts:
 
 # The '''Shortkeys options popup''', which allows more flexibility and options and power but doesn't allow shortcuts to run when the address bar is focused or when you're on the new tab page (due to browser restrictions on extensions)
-# Chrome's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to browser restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
+# The browser's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to browser restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
 
 The main benefit of using the browser's Keyboard Shortcut settings is that it will work on special pages (such as on the new tab page) and when the address bar is focused, whereas shortcuts entered from the Shortkeys settings don't have access to that. You can even set them to work when you don't have the browser focused at all.
 
 The main cons are that you're more restricted in which shortcuts you can enter (for example, you HAVE to use either `cmd`/`ctrl` or `alt`), and you can't enable/disable on specific sites or when typing in form fields.
 
-Some types of actions are supported in both Shortkey's custom settings popup AND Chrome's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
+Some types of actions are supported in both Shortkey's custom settings popup AND the browser's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
 
-To try it out, visit [chrome://extensions chrome://extensions] and scroll to the bottom, then click "Keyboard Shortcuts." or just enter this URL onto the address bar: [chrome://extensions/configureCommands chrome://extensions/configureCommands]
+To try it out, in both Chrome and Firefox, visit the Extensions/Addons page and click the Keyboard Shortcut or Extension Shortcuts link from there.
 
-*Chrome Shortcuts: https://support.google.com/chromebook/answer/183101?hl=en
-*Chrome Developer Tools shortcuts: https://developers.google.com/web/tools/chrome-devtools/shortcuts
+===Can I use Shortkeys to disable a core browser shortcut?===
 
-===Can I use Shortkeys to disable a core Chrome shortcut?===
+Shortkeys does its best to make this possible, but in some cases browsers just doesn't allow it. It depends on the shortcut. Here are the steps to try:
 
-Shortkeys does its best to make this possible, but in some cases Chrome just doesn't allow it. It depends on the shortcut. Here are the steps to try:
-
-# Go to [chrome://extensions chrome://extensions] and click "Keyboard Shortcuts" at the bottom
+# Go to the Extensions/Addons page in the browser and click "Keyboard Shortcuts" or "Extension Shortcuts" from there
 # Find the one that says `Do nothing (disable Chrome shortcut)` and type the shortcut you want to disable next to that
 # Click save and see if that worked. If it worked, then great, you're done!
-# If that didn't work, go to the [chrome://extensions/?options=logpjaacgmcbpdkdchjiaagddngobkck Shortkeys settings] and add a new Shortcut
+# If that didn't work, go to the options page for Shortkeys and add a new Shortcut
 # Type the shortcut you want to disable into the Keyboard Shortcut field
 # Change the behavior to "Do nothing" (at the bottom of the list).
 # Save that, then reload a browser tab somewhere and test it.
-# If it STILL didn't work, then most likely the one you want to disable is one of the ones that [[Chrome doesn't allow disabling|Shortcut keys Chrome doesn't allow disabling]].
+# If it STILL didn't work, then most likely the one you want to disable is one of the ones that the browser doesn't allow disabling.
 
-===Why aren't my settings being synced to my other Chrome installations?===
+===Why aren't my settings being synced to my other browser installations?===
 
-Out of the box, Shortkeys tries to sync all of your settings using Chrome's built in syncing API. However, that API has strict limits; specifically, it [https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM refuses to sync anything over 8KB]. If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
+Out of the box, Shortkeys tries to sync all of your settings using browser's built in syncing API. However, that API has strict limits; specifically, it [https://developer.chrome.com/extensions/storage#property-sync-QUOTA_BYTES_PER_ITEM refuses to sync anything over 8KB]. If you have lots of settings, or settings with large snippets of JS code, for example, then your settings may be over 8KB.
 
 In that case, Shortkeys will still save your settings locally, and everything will still work, but your settings won't automatically sync to any other Chrome installations you have signed into your account, such as if you have multiple computers. You'll have to manually move them yourself in that case.
 
