@@ -12,14 +12,14 @@ So you added some shortcuts and they aren't working? Here are some things to try
 * Try testing with a very simple shortcut, such as `ctrl+j` to scroll to the bottom of the page.
 * If all else fails, [https://github.com/mikecrittenden/chrome-shortkeys/issues file an issue].
 
-===Do I use Chrome's "Keyboard Shortcuts" settings or the Shortkeys options page?===
+===Do I use the browser's "Keyboard Shortcuts" settings or the Shortkeys options page?===
 
 Shortkeys offers 2 methods of adding shortcuts:
 
-# The '''Shortkeys options popup''', which allows more flexibility and options and power but doesn't allow shortcuts to run when the address bar is focused or when you're on the new tab page (due to Chrome's restrictions on extensions)
-# Chrome's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to Chrome's restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
+# The '''Shortkeys options popup''', which allows more flexibility and options and power but doesn't allow shortcuts to run when the address bar is focused or when you're on the new tab page (due to browser restrictions on extensions)
+# Chrome's '''built in "Keyboard Shortcuts" popup''', which is more limited in functionality (due to browser restrictions on keyboard shortcuts) but will ensure that your shortcuts will always work no matter what is focused
 
-The main benefit of using Chrome's keyboard shortcut settings is that it will work on special pages (such as on the new tab page) and when the address bar is focused, whereas shortcuts entered from the Shortkeys settings don't have access to that. You can find a list of Chrome's Windows shortcuts here: [[Windows Shortcut keys]]
+The main benefit of using the browser's Keyboard Shortcut settings is that it will work on special pages (such as on the new tab page) and when the address bar is focused, whereas shortcuts entered from the Shortkeys settings don't have access to that. You can find a list of Chrome's Windows shortcuts here: [[Windows Shortcut keys]]
 
 The main cons are that you're more restricted in which shortcuts you can enter (for example, you HAVE to use either `cmd`/`ctrl` or `alt`), and you can't enable/disable on specific sites or when typing in form fields.
 
