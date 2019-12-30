@@ -76,12 +76,16 @@ Visit the [[FAQs and Troubleshooting]] page.
 | Mute/unmute tab | Tabs | Toggle muting on the current tab | ✔️ |
 | Move tab left | Tabs | Swap the current tab with the one to the left of it | ✔️ |
 | Move tab right | Tabs | Swap the current tab with the one to the right of it | ✔️ |
+| Move tab to first position | Tabs | Move the current tab to the far left | ✔️ |
+| Move tab to last position | Tabs | Move the current tab to the far right | ✔️ |
 | Scroll to top | Scrolling | Jump to the very top of the page | ✔ |
 | Scroll to bottom | Scrolling | Jump to the very bottom of the page | ✔ |
 | Scroll up | Scrolling | Scroll up by 50px | ✔ |
 | Scroll up more | Scrolling | Scroll up by 500px | ✔ |
+| Page up | Scrolling | Scroll up 1 page | ✔ |
 | Scroll down | Scrolling | Scroll down by 50px | ✔ |
 | Scroll down more | Scrolling | Scroll down by 500px | ✔ |
+| Page down | Scrolling | Scroll down 1 page | ✔ |
 | Scroll left | Scrolling | Scroll left by 50px | ✔ |
 | Scroll left more | Scrolling | Scroll left by 500px | ✔ |
 | Scroll right | Scrolling | Scroll right by 50px | ✔ |
@@ -97,6 +101,7 @@ Visit the [[FAQs and Troubleshooting]] page.
 | New window | Windows | Open a new empty window | ✔ |
 | New private window | Windows | Open a new incognito/private window | ✔ |
 | Close window | Windows | Close the current window, including all tabs | ✔ |
+| Toggle fullscreen | Windows | Toggle whether the current window is fullscreen | ✔ |
 | Zoom in | Zooming | Zoom in on the current page | ✔ |
 | Zoom out | Zooming | Zoom out on the current page | ✔ |
 | Reset zoom | Zooming | Reset the zoom to 100% (default) | ✔ |
