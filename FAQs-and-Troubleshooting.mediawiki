@@ -62,9 +62,17 @@ This is required to get a list of your bookmarks in order to bind keyboard short
 
 This is required for the "Copy URL to clipboard" command.
 
-==== Manage your apps, extensions, and themes====
+====Manage your apps, extensions, and themes====
 
 This is required for the "Open App" which allows you to launch a Chrome app.
+
+====Access the page debugger backend====
+
+This is required for taking screenshots of the page on demand.
+
+====Manage your downloads====
+
+This is required for opening the latest download and clearing the list of downloads.
 
 ====Other permissions====
 
