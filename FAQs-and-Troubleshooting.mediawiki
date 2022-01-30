@@ -25,7 +25,7 @@ The main cons are that you're more restricted in which shortcuts you can enter (
 
 Some types of actions are supported in both Shortkey's custom settings popup AND the browser's keyboard shortcuts settings. For example, actions that don't require extra fields/information (such as the Javascript action and the Open Bookmark action) and don't need access to the page (such as the zooming actions) can be added in both places.
 
-To try it out, in both Chrome and Firefox, visit the Extensions/Addons page and click the Keyboard Shortcut or Extension Shortcuts link from there. For Chrome, the url of the Extensions shortcut page is [chrome://extensions/configureCommands](chrome://extensions/configureCommands).
+To try it out, in both Chrome and Firefox, visit the Extensions/Addons page and click the Keyboard Shortcut or Extension Shortcuts link from there. For Chrome, the url of the Extensions shortcut page is chrome://extensions/shortcuts.
 
 ===Can I use Shortkeys to disable a core browser shortcut?===
 
