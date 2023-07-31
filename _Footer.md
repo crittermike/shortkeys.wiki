@@ -1,11 +1,14 @@
-Prettty good. Add an inbuilt shortcut for downloads tho
-^
-|
-|
--- chrome does at least have ctrl + J built in shortcut for this, fyi. It's at least something for ya..
+<hr>
+<footer>
+<text style="text-align: center;">Prettty good. Add an inbuilt shortcut for downloads tho</text><br/>
+<text style="text-align: center;">^</text><br/>
+<text style="text-align: center;">|</text><br/>
+<text style="text-align: center;">chrome does at least have ctrl + J built in shortcut for this, fyi. It's at least something for ya..</text><br/>
+<text style="text-align: center;">~sudormrf</text><br/>
+<br/><br/><br/><br/>
+<text style="text-align: center;">now it's hacker time....</text>
 
-
-
+<br/><br/><br/>
 
 ```yaml
 Welcome to Hacker Terminal 2.0
@@ -67,3 +70,6 @@ ALERT! CRITICAL ERROR:  nul
 
 Connection to 192.30.255.113 closed unexpectedly.
 ```
+
+
+</footer>
